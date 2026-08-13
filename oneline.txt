@@ -1,0 +1,4 @@
+* 5102453 feat: add system-info and deploy scripts
+* 441e9a8 update-readme
+* 8a99be6 feat: add hello script
+* d77597e initial commit
